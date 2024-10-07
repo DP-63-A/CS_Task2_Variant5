@@ -8,10 +8,10 @@
 
 ## Створення проекту самостійно
 Ви можете створювати проект самостійно за допомогою 
-[консолі](Authors.txt)
-[VisualStudio](Authors.txt) 
-[Raider](Authors.txt) 
-[VSCode](Authors.txt) 
+* [консолі](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-new)  
+* [VisualStudio](https://learn.microsoft.com/en-us/visualstudio/ide/create-new-project?view=vs-2022)  
+* [Raider](https://www.jetbrains.com/help/rider/Creating_and_Opening_Projects_and_Solutions.html)  
+* [VSCode](https://learn.microsoft.com/en-us/dotnet/core/tutorials/with-visual-studio-code?pivots=dotnet-8-0)  
 Під час створення проекту необхідно одирати версію .NET8, як для самого проекту так і для Юніт тестів
 
 Після створення проекту у ваш файли проектів (*.csproj) необхідно двідредагувати блок <PropertyGroup> щоб він виглядав так
