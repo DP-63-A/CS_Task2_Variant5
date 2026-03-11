@@ -18,6 +18,19 @@
 </PropertyGroup>
 ```` 
 
+### Configuring a project based on this repository  
+1. Download this project as an archive to your computer or clone the repository (after cloning, proceed immediately to step 4).  
+2. Move the archive to the working directory.  
+3. Unzip this archive.  
+4. Change the name of the **EmptyTask** folder to match the file requirements (e.g. 2026_PT_Ivanov_I_I_Lab_1).  
+5. Navigate to the renamed directory.  
+6. Go to https://gitlab.com and create an empty repository there, without Readme.md, with the same name as in step 4.  
+7. Run the commands specified on https://gitlab.com.  
+    7.1 To push an existing project (Push an existing folder)  
+    7.2 To push an existing repository (Push an existing repository)   
+8. Open the solution and implement the required functionality.  
+9. Do not rename the projects inside.  
+
 
 ## Russian (Русский)  
 
