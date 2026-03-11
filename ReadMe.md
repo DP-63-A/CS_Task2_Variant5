@@ -1,58 +1,84 @@
 # Education task Project example
 
-## Способи створення проекту
-Кожен проект який створюється на парах або самостійно має працбювати належним чином та бути правильно налаштованим  
-Перед здачею проекту Ви маєте переконатись не лише в тому що у вас виконуються усі Юніт тести, а і в тому, що з вашим кодом все гаразд.
-Це означає що в ньому **немає бути помилок під час компіляції а і усунуто усі варнинги**.
+## English
+### General Recommendations
+* Every project, whether created in class or independently, must function properly and be configured correctly.  
+* Before submitting a project, you must ensure not only that all Unit tests are passed, but also that your code is in order.  
+* This means that it must not only be free of compilation errors, but also that all warnings have been resolved.  
+* Adding new warnings to the <NoWarn></NoWarn> block (or other equivalent actions) is only permitted with the instructor's approval.  
+* The project settings block (*.csproj) specified below cannot be modified except in the cases described above.  
+````  
+<PropertyGroup>  
+<OutputType>Exe</OutputType>
+<TargetFramework>NET8.0</TargetFramework>
+<EnableNETAnalyzers>true</EnableNETAnalyzers>
+<AnalysisMode>AllEnabledByDefault</AnalysisMode>
+<CodeAnalysisTreatWarningsAsErrors>false</CodeAnalysisTreatWarningsAsErrors>
+<NoWarn>SA0001,SA1633</NoWarn>
+</PropertyGroup>
+```` 
 
 
-## Створення проекту самостійно
-Ви можете створювати проект самостійно за допомогою 
-* [консолі](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-new)  
-* [VisualStudio](https://learn.microsoft.com/en-us/visualstudio/ide/create-new-project?view=vs-2022)  
-* [Raider](https://www.jetbrains.com/help/rider/Creating_and_Opening_Projects_and_Solutions.html)  
-* [VSCode](https://learn.microsoft.com/en-us/dotnet/core/tutorials/with-visual-studio-code?pivots=dotnet-8-0)  
-Під час створення проекту необхідно одирати версію .NET8, як для самого проекту так і для Юніт тестів
+## Russian (Русский)  
 
-Після створення проекту у ваш файли проектів (*.csproj) необхідно двідредагувати блок <PropertyGroup> щоб він виглядав так
-```
-  <PropertyGroup>
-    <OutputType>Exe</OutputType>
-    <TargetFramework>NET8.0</TargetFramework>
-    <EnableNETAnalyzers>true</EnableNETAnalyzers>
-    <AnalysisMode>AllEnabledByDefault</AnalysisMode>
-    <CodeAnalysisTreatWarningsAsErrors>false</CodeAnalysisTreatWarningsAsErrors>
-    <NoWarn>SA0001,SA1633</NoWarn>
-  </PropertyGroup>
-  ```
+### Общие рекомендации  
+* Каждый проект, который создается на парах или самостоятельно, должен работать надлежащим образом и быть правильно настроен.  
+* Перед сдачей проекта Вы должны убедиться не только в том, что у вас выполняются все тесты Юнит, но и в том, что с вашим кодом все в порядке.  
+* Это означает, что в нем **не только должны отсутствовать ошибки во время компиляции, но и устранены все варнинги**.  
+* Добавление новых варнингов в блок <NoWarn></NoWarn> (или другие эквивалентные действия) исключительно по согласованию с преподавателем.  
+* Указанный ниже блок настройки проекта (*.csproj) изменению не подлежит за исключением описаных выше случаев  
+````  
+<PropertyGroup> 
+<OutputType>Exe</OutputType> 
+<TargetFramework>NET8.0</TargetFramework> 
+<EnableNETAnalyzers>true</EnableNETAnalyzers> 
+<AnalysisMode>AllEnabledByDefault</AnalysisMode> 
+<CodeAnalysisTreatWarningsAsErrors>false</CodeAnalysisTreatWarningsAsErrors> 
+<NoWarn>SA0001,SA1633</NoWarn> 
+</PropertyGroup> 
+````
+### Донастройка проекта на основе этого репозитория  
+1. Загружаем этот проект как архив к себе на компьютер или клонируем репозиторий (после клонирования сразу переходим на пункт 4.).  
+2. Переносим архив в рабочий каталог  
+3. Распаковываем этот архив  
+4. Меняем название папки **EmptyTask** в соответствии с требованиями к файлам (например 2026_PT_Ivanov_I_I_Lab_1)  
+5. Переходим к переименованному каталогу.
+6. Переходим на https://gitlab,.com создаем там пустой репозиторий без Readme.md с таким же названием, что и в пункте 4  
+7. Выполняем те команды, которые прописаны на https://gitlab.com  
+    7.1 чтобы запушить существующий проект (Push an existing folder)    
+    7.2 чтобы запушить существующий репозиторий (Push an existing repository)    
+8. Открываем солюшен и реализуем требуемый функционал.  
+9. Не переименовываем проекты внутри.  
 
-Додати блок для налаштування **StyleCop**
-  ```
-  <ItemGroup>
-    <AdditionalFiles Include="..\code-analysis.ruleset" Link="Properties\code-analysis.ruleset" />
-    <AdditionalFiles Include="..\stylecop.json" Link="Properties\stylecop.json" />
-  </ItemGroup>
-```
-та блок з налаштуванням версії **StyleCop**
-```
-  <ItemGroup>
-    <PackageReference Include="StyleCop.Analyzers" Version="1.1.118">
-      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-      <PrivateAssets>all</PrivateAssets>
-    </PackageReference>
-  </ItemGroup>
-```
+## Ukrainian (Українська)
+
+### Загальні рекомендації  
+* Кожен проект, який створюється на парах чи самостійно, повинен працювати належним чином та бути правильно налаштований.  
+* Перед складанням проекту Ви повинні переконатися не тільки в тому, що у вас виконуються всі тести Юніт, але й у тому, що з вашим кодом все гаразд.  
+* Це означає, що в ньому **не тільки повинні бути відсутні помилки під час компіляції, а й усунуті всі варнінги**.  
+* Додавання нових варнінгів до блоку <NoWarn></NoWarn> (або інших еквівалентних дій) виключно за погодженням з викладачем.  
+* Наведений нижче блок налаштування проекту (*.csproj) зміні не підлягає за винятком описаних вище випадків   
+````
+<PropertyGroup>
+<OutputType>Exe</OutputType>
+<TargetFramework>NET8.0</TargetFramework>
+<EnableNETAnalyzers>true</EnableNETAnalyzers>
+<AnalysisMode>AllEnabledByDefault</AnalysisMode>
+<CodeAnalysisTreatWarningsAsErrors>false</CodeAnalysisTreatWarningsAsErrors>
+<NoWarn>SA0001,SA1633</NoWarn>
+</PropertyGroup>
+````
 
 
-
-
-## Створення проекту на основі цього репозиторію
-1. Завантажуємо цей проет як архів до себе на комп'ютер.  
+### Доналаштування проекту на основі цього репозиторію  
+1. Завантажуємо цей проет як архів до себе на комп'ютер або клонуємо репозиторій (після клонування одразу переходимо на пункт 4.).  
 2. Переносимо архів до робочого каталогу  
-3. Розпаковуємо цей архив
-4. Міняємо назву папки **EmptyTask** відповідно до вимог до файлів  
+3. Розпаковуємо цей архив  
+4. Міняємо назву папки **EmptyTask** відповідно до вимог до файлів (нариклад 2026_PT_Ivanov_I_I_Lab_1)  
 5. Переходимо до переіменованого каталогу.  
-6. Переходимо на https://gitlab,.com створюємо там порожній репозиторій без Readme.md з такою самою назвою що і у пункті 4
-7. Виконуємо ті команди що прописані на https://gitlab,.com  щоб запушити існуючий проект (Push an existing folder)  
-8. Відкриваємо солюшен та реалізуємо протрібний функціонал.
+6. Переходимо на https://gitlab,.com створюємо там порожній репозиторій без Readme.md з такою самою назвою що і у пункті 4  
+7. Виконуємо ті команди що прописані на https://gitlab.com  
+  7.1 щоб запушити існуючий проект (Push an existing folder)  
+  7.2 щоб запушити існуючий репозиторій (Push an existing repository)  
+8. Відкриваємо солюшен та реалізуємо протрібний функціонал.  
 9. Не переіменовуємо проекти що всередині.  
